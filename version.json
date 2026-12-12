@@ -1,6 +1,6 @@
 {
-  "app_version": "1.0.7",
-  "web_version": "1.2.6",
+  "app_version": "1.0.8",
+  "web_version": "1.2.7",
   "web_files": [
     "index.html",
     "style.css",
@@ -20,5 +20,5 @@
     "exports.js",
     "filamentos_logic.js"
   ],
-  "notas": "La ganancia ya descuenta tu mano de obra, cada total dice que suma y el mega proyecto avisa del margen de error en los gramos"
+  "notas": "Nuevo modo Simple: deja a la vista solo lo de todos los días y con Agregar opcion sacas lo que necesites; pantalla mas angosta y resultados mas cortos"
 }
